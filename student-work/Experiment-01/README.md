@@ -1,5 +1,3 @@
-
-
 \# Git Essentials – Experiment 1
 
 
@@ -50,9 +48,19 @@ Register Number: 24CS2019-1105
 
 
 
+\## Feature Update
+
+
+
+\- Added a new feature update section.
+
+\- Practiced Git branching operations.
+
+\- Learned how to track and review changes using Git.
+
+
+
 \## Result
 
 Git version control operations were performed successfully.
-
-
 
